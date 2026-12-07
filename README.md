@@ -52,7 +52,7 @@ Sarsen Skywatch turns a Cheap Yellow Display (CYD) into a live radar of the airc
 <p align="center">
   <img src="/images/OpenSky_Options.png" width="180" alt="OpenSky account page">
   <img src="/images/OpenSky_Creds.png" width="180" alt="OpenSky credentials">
-  <img src="/images/Setting_OpenSky.png" width="180" alt="Entering credentials">
+  <img src="/images/Settings.png" width="180" alt="Entering credentials">
 </p>
 
 4. **Set your location:** open **Customise** on the dashboard and enter your latitude, longitude and range. The default is Heathrow Airport, so expect a lot of aircraft at first!
