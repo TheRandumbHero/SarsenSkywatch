@@ -1,5 +1,11 @@
 # Changelog
 
+## Sarsen Skywatch v2.2.1
+
+### Fixes
+
+- **Wrong flight details for some aircraft.** Callsigns were cut to 6 characters, so a flight like SWA3664 was looked up as SWA366, and the detail screen showed another flight's route. Full callsigns (up to 8 characters) are now shown and looked up.
+
 ## Sarsen Skywatch v2.2.0
 
 RandumbRadar 2 is now **Sarsen Skywatch**, by Sarsen3D. This release brings a completely redesigned look, wireless updates and a custom radar range. Your settings carry over from RandumbRadar 2.

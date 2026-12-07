@@ -1,4 +1,4 @@
 {
-  "version": "v2.2.0 (ILI9341)",
-  "notes": "Sarsen Skywatch: new look, OTA updates, custom range"
+  "version": "v2.2.1 (ILI9341)",
+  "notes": "Fix: full callsigns, so flight details match the right flight"
 }
