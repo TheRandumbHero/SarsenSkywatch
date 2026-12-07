@@ -1,4 +1,49 @@
-# RandumbRadar2 v2.0.0
+# Changelog
+
+## Sarsen Skywatch v2.2.0
+
+RandumbRadar 2 is now **Sarsen Skywatch**, by Sarsen3D. This release brings a completely redesigned look, wireless updates and a custom radar range. Your settings carry over from RandumbRadar 2.
+
+### New features
+
+- **Wireless (OTA) updates:** install new firmware from the web dashboard's Update page. No USB cable or reflashing needed, and settings are kept.
+- **Custom range:** any range from 5 to 500 km, set on the device (with +/- buttons and presets) or on the web dashboard. The scan rate adjusts automatically so larger areas stay within OpenSky's free daily limit.
+- **Live web dashboard:** aircraft count, next scan countdown, Wi-Fi signal and status update live without reloading.
+- **Route codes:** the aircraft detail screen shows airport codes (e.g. LHR > JFK) above the airport names.
+
+### New look
+
+- New Sarsen Skywatch branding, logo and teal colour scheme.
+- Redesigned radar: smooth anti-aliased graphics, a phosphor-style fading sweep, range rings with distance labels, and a north marker.
+- Aircraft are coloured by altitude, leave short fading trails, and are labelled with callsign and flight level. Emergency squawks pulse red.
+- Redesigned sidebar with aircraft count, range, a next-scan ring, Wi-Fi signal bars and a settings button.
+- Redesigned aircraft detail screen with route, altitude, speed, vertical speed, distance, a heading compass, aircraft type and registration.
+- Redesigned touch settings menus with cards and toggle switches.
+- Redesigned web dashboard that works on phones and PCs, with colour swatches and on/off switches.
+
+### Improvements
+
+- The radar sweep no longer freezes while aircraft data downloads. Downloads now run in the background on the ESP32's second core.
+- The device and the settings button stay responsive during scans.
+- More free memory, which makes aircraft and route lookups more reliable.
+- The web dashboard is available at **http://skywatch.local** as well as the IP address.
+- The setup Wi-Fi network is now called **SarsenSkywatch**.
+
+### Fixes
+
+- Touch-screen settings now survive a restart.
+- The Wi-Fi setup screen logo is no longer squashed.
+- Web pages no longer occasionally load blank once the radar is running.
+- Large vertical speeds no longer overflow their box on the detail screen.
+- The web page and the touch menu now offer the same radar colours.
+
+### Security
+
+- Your OpenSky client secret is no longer sent back to the browser, and logins and Wi-Fi passwords are no longer put in the page address.
+
+---
+
+## RandumbRadar 2 v2.0.0
 
 This is the first stable release of RandumbRadar 2.0, bringing a complete redesign, new hardware support, and many quality-of-life improvements.
 
